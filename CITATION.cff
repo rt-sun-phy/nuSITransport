@@ -1,0 +1,25 @@
+cff-version: 1.2.0
+message: "If you use nuSITransport, please cite the paper below."
+title: nuSITransport
+type: software
+authors:
+  - name: "nuSITransport contributors"
+license: GPL-2.0-only
+preferred-citation:
+  type: article
+  title: "Lower Bound on the Lightest Neutrino Mass with Resonant Neutrino Self-Interactions"
+  authors:
+    - family-names: Ge
+      given-names: Shao-Feng
+    - family-names: Pinheiro
+      given-names: João Paulo
+    - family-names: Qin
+      given-names: Shaoyang
+    - family-names: Sun
+      given-names: Ruitao
+    - family-names: Titov
+      given-names: Oleg
+  journal: "arXiv preprint arXiv:2611.34213"
+  year: 2026
+  doi: "10.48550/arXiv.2611.34213"
+  url: "https://arxiv.org/abs/2611.34213"
