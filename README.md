@@ -4,9 +4,9 @@
 
 This code solves the **double transport equations with double regeneration terms** for the coupled evolution of ultra-high-energy (UHE) astrophysical neutrinos and anti-neutrinos. It calculates the fluxes arriving at Earth with and without neutrino self-interactions (νSI), as discussed in [Ge et al., *Lower Bound on the Lightest Neutrino Mass with Resonant Neutrino Self-Interactions*](https://arxiv.org/abs/2611.34213).
 
-We consider the resonant $s$-channel scattering of UHE neutrinos with the cosmic neutrino background (CνB) mediated by a light scalar $\phi$. For a CνB neutrino $\nu_i$ with momentum $\mathbf{k}$ and energy $E_i\equiv\sqrt{\mathbf{k}^2+m_i^2}$, the squared center-of-mass energy is $s\simeq 2E_\nu(E_i-|\mathbf{k}|\cos\theta)$, where $\theta$ is the scattering angle. The cross section is resonantly enhanced at $s=m_\phi^2$.
+<!-- We consider the resonant $s$-channel scattering of UHE neutrinos with the cosmic neutrino background (CνB) mediated by a light scalar $\phi$. For a CνB neutrino $\nu_i$ with momentum $\mathbf{k}$ and energy $E_i\equiv\sqrt{\mathbf{k}^2+m_i^2}$, the squared center-of-mass energy is $s\simeq 2E_\nu(E_i-|\mathbf{k}|\cos\theta)$, where $\theta$ is the scattering angle. The cross section is resonantly enhanced at $s=m_\phi^2$.
 
-In the non-relativistic limit $|\mathbf{k}|\ll m_i$, the resonance happens at $E_\nu \simeq m_\phi^2/(2m_i)$. If the lightest neutrino is still relativistic, the resonance happens over a much broader energy range $E_\nu^-\leq E_\nu\leq E_\nu^+$, leaving a wide dip in the UHE neutrino flux.
+In the non-relativistic limit $|\mathbf{k}|\ll m_i$, the resonance happens at $E_\nu \simeq m_\phi^2/(2m_i)$. If the lightest neutrino is still relativistic, the resonance happens over a much broader energy range $E_\nu^-\leq E_\nu\leq E_\nu^+$, leaving a wide dip in the UHE neutrino flux. -->
 
 In our analysis, we compare the simulated event spectrum with the IceCube HESE 7.5-year data to put a lower bound on the lightest neutrino mass for the range of mediator masses discussed in the paper. The calculation provided here ends with the neutrino and anti-neutrino fluxes at Earth, before the event simulation and the HESE fit.
 
@@ -29,7 +29,9 @@ The comoving diffused fluxes of neutrinos and anti-neutrinos evolve according to
 
 Here $i$ labels the mass eigenstate, $\mathcal S_i^a$ is the astrophysical source term, $H$ is the Hubble rate and $\Gamma_i^a$ is the absorption rate. In the regeneration term $\Gamma_i^{ab}$, $a$ labels the incident species and $b$ the regenerated species, with $a,b\in\{\nu,\bar\nu\}$.
 
-In each resonant scattering, one UHE neutrino or anti-neutrino is absorbed and one neutrino and one anti-neutrino are regenerated at lower energies. As illustrated in Fig. 4, both $\nu$ and $\bar\nu$ in the initial state contribute to each of the two transport equations. The [numerical notes](docs/transport.md) relate the absorption and regeneration terms to the functions in the code.
+In each resonant scattering, one UHE neutrino or anti-neutrino is absorbed and one neutrino and one anti-neutrino are regenerated at lower energies. 
+<!-- As illustrated in Fig. 4, both $\nu$ and $\bar\nu$ in the initial state contribute to each of the two transport equations.  -->
+The [numerical notes](docs/transport.md) relate the absorption and regeneration terms to the functions in the code.
 
 ## Prerequisites and basic usage
 
